@@ -43,7 +43,7 @@ export default function Contact() {
                 <Phone className="w-4 h-4 text-gold" />
               </div>
               <div className="text-left">
-                <div className="text-xs text-ivory/40 mb-0.5">Call</div>
+                <div className="text-xs text-ivory/60 mb-0.5">Call</div>
                 <div className="font-medium">+357 99 164 158</div>
               </div>
             </a>
@@ -56,7 +56,7 @@ export default function Contact() {
                 <Mail className="w-4 h-4 text-gold" />
               </div>
               <div className="text-left">
-                <div className="text-xs text-ivory/40 mb-0.5">Email</div>
+                <div className="text-xs text-ivory/60 mb-0.5">Email</div>
                 <div className="font-medium">alexanderpapacosta@gmail.com</div>
               </div>
             </a>

@@ -5,11 +5,11 @@ export default function Footer() {
     <footer className="border-t border-white/8 py-12">
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
         <Logo />
-        <p className="text-sm text-ivory/40 text-center">
+        <p className="text-sm text-ivory/60 text-center">
           © {new Date().getFullYear()} TechFlows. AI-native systems built only for your
           business.
         </p>
-        <div className="flex gap-6 text-sm text-ivory/45">
+        <div className="flex gap-6 text-sm text-ivory/60">
           <a
             href="mailto:alexanderpapacosta@gmail.com"
             className="hover:text-gold transition-colors"

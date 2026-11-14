@@ -43,7 +43,7 @@ export default function Industries() {
                 <span className="text-xl md:text-2xl font-sans font-semibold group-hover:text-gold transition-colors">
                   {item.name}
                 </span>
-                <span className="text-sm text-ivory/45 group-hover:text-ivory/70 transition-colors">
+                <span className="text-sm text-ivory/60 group-hover:text-ivory/70 transition-colors">
                   {item.note}
                 </span>
               </a>

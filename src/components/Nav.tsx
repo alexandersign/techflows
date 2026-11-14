@@ -59,34 +59,37 @@ export default function Nav() {
         </div>
 
         <button
-          className="lg:hidden text-ivory/70 hover:text-ivory"
+          className="lg:hidden p-2.5 -mr-2.5 text-ivory/70 hover:text-ivory"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
         >
           {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </nav>
 
       <motion.div
+        id="mobile-menu"
         initial={false}
         animate={{ height: open ? "auto" : 0 }}
         transition={{ duration: 0.3 }}
         className="lg:hidden overflow-hidden bg-navy/95 backdrop-blur-xl border-b border-white/8"
       >
-        <div className="px-6 pb-6 pt-2 flex flex-col gap-4">
+        <div className="px-6 pb-6 pt-2 flex flex-col gap-1">
           {links.map((l) => (
             <a
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
-              className="text-ivory/80 hover:text-gold transition-colors py-1"
+              className="text-ivory/80 hover:text-gold transition-colors py-3"
             >
               {l.label}
             </a>
           ))}
           <a
             href="mailto:alexanderpapacosta@gmail.com"
-            className="mt-2 px-5 py-2.5 text-sm font-semibold bg-gold text-navy text-center"
+            className="mt-3 px-5 py-3 text-sm font-semibold bg-gold text-navy text-center"
           >
             Let's connect
           </a>

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { useInView } from "framer-motion";
+import { useInView, useReducedMotion } from "framer-motion";
 import Reveal from "./Reveal";
 
 function Counter({
@@ -15,8 +15,13 @@ function Counter({
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true });
 
+  const reduceMotion = useReducedMotion();
   useEffect(() => {
     if (!inView) return;
+    if (reduceMotion) {
+      setCount(to);
+      return;
+    }
     let current = 0;
     const duration = 2000;
     const interval = 16;
@@ -33,7 +38,7 @@ function Counter({
       }
     }, interval);
     return () => clearInterval(timer);
-  }, [inView, to]);
+  }, [inView, to, reduceMotion]);
 
   const display =
     count >= 1_000_000
